@@ -35,7 +35,7 @@
 - [Arduino Uno R3 — документация платы](https://docs.arduino.cc/hardware/uno-rev3/) — базовые характеристики и распиновка.
 - [ESP-IDF Programming Guide](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/) — официальная документация ESP32.
 - [Wokwi: ESP32 Wi-Fi](https://docs.wokwi.com/guides/esp32-wifi) — сетевые возможности симуляции.
-- [OpenGlass](https://github.com/BasedHardware/OpenGlass) — пример устройства с камерой, микрофоном и внешней AI-обработкой. Проверять совместимость оборудования и актуальность реализации перед сборкой.
+- [OpenGlass](https://github.com/BasedHardware/OpenGlass) — пример устройства с камерой, микрофоном и внешней AI-обработкой. Исторический проект: репозиторий больше не поддерживается, актуальная разработка перенесена в Omi. Использовать как референс, а не инструкцию для текущей сборки.
 
 ## Порядок чтения
 
